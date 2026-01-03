@@ -1,0 +1,25 @@
+baseURL = "https://example.pages.dev/"
+languageCode = "fr-fr"
+title = "Guides Bébé"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowShareButtons = false
+
+[menu]
+  [[menu.main]]
+    name = "Sac à langer"
+    url = "/sac-a-langer/"
+    weight = 1
+  [[menu.main]]
+    name = "Liste naissance"
+    url = "/liste-naissance/"
+    weight = 2
+  [[menu.main]]
+    name = "Sorties bébé"
+    url = "/sorties-bebe/"
+    weight = 3
+
